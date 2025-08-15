@@ -1,4 +1,4 @@
-package turan;
+package mainpkg.turan;
 
 import javafx.collections.ObservableList;
 import javafx.event.ActionEvent;

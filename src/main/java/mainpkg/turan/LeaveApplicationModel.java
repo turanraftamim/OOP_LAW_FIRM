@@ -1,4 +1,4 @@
-package turan;
+package mainpkg.turan;
 
 public class LeaveApplicationModel {
     private String employeeId;

@@ -1,9 +1,8 @@
-package turan;
+package mainpkg.turan;
 
 import javafx.event.ActionEvent;
 import javafx.scene.control.*;
 import javafx.scene.control.cell.PropertyValueFactory;
-import mainpkg.lawfirm.turan.EmAttendanceModel;
 
 import java.time.LocalDate;
 

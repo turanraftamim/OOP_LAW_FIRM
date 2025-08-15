@@ -1,4 +1,4 @@
-package turan;
+package mainpkg.turan;
 
 import java.time.LocalDate;
 

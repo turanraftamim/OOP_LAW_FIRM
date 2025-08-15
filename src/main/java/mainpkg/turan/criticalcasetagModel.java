@@ -1,16 +1,16 @@
-package turan;
+package mainpkg.turan;
 
-public class ArchiveCaseModel {
+public class criticalcasetagModel {
     private String caseId;
     private String caseName;
     private String status;
-    private String completionDate;
+    private String priority;
 
-    public ArchiveCaseModel(String caseId, String caseName, String status, String completionDate) {
+    public criticalcasetagModel(String caseId, String caseName, String status, String priority) {
         this.caseId = caseId;
         this.caseName = caseName;
         this.status = status;
-        this.completionDate = completionDate;
+        this.priority = priority;
     }
 
     public String getCaseId() {
@@ -37,21 +37,21 @@ public class ArchiveCaseModel {
         this.status = status;
     }
 
-    public String getCompletionDate() {
-        return completionDate;
+    public String getPriority() {
+        return priority;
     }
 
-    public void setCompletionDate(String completionDate) {
-        this.completionDate = completionDate;
+    public void setPriority(String priority) {
+        this.priority = priority;
     }
 
     @Override
     public String toString() {
-        return "ArchiveCaseModel{" +
+        return "criticalcasetagModel{" +
                 "caseId='" + caseId + '\'' +
                 ", caseName='" + caseName + '\'' +
                 ", status='" + status + '\'' +
-                ", completionDate='" + completionDate + '\'' +
+                ", priority='" + priority + '\'' +
                 '}';
     }
 }

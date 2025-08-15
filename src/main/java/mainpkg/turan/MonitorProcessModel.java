@@ -1,4 +1,4 @@
-package turan;
+package mainpkg.turan;
 
 public class MonitorProcessModel {
     private String caseId;
